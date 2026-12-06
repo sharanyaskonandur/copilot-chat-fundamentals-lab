@@ -2,23 +2,23 @@
 
 Six VS Code-only hands-on exercises following the
 **GitHub Copilot Chat Hands-on Lab - 1 Hour** deck, with an Ask, Plan, and Agent
-comparison in the test-generation exercise, plus two optional bonus labs.
+comparison in the test-generation exercise, plus three optional bonus labs.
 The exercises use lab pages numbered in agenda order, with step-by-step instructions,
 sample files, compact screenshots, and links to the original labs.
 
 **Before the session:** Install VS Code with Copilot Chat
 enabled, sign in with a GitHub account with Copilot access, and open this
-repository locally. No programming experience is required.
+repository locally. No programming experience or language runtimes are required
+to follow the chat exercises.
 
-**Optional setup for Lab 4:** Install Node.js 22 or later to run its small Agent-mode
-exercise. No npm dependencies are needed for that lab. Without Node.js, compare
-the responses and file changes, but do not claim the tests ran.
-
+**Optional setup for running tests:** Install Node.js 22 or later and run
+`npm install` from the repository root only if you want to execute the Mocha
+tests in exercise 4. Otherwise, skip installation and review the tests in chat.
 Java and Python files can also be read in chat without installing their runtimes.
 
 Use Copilot Chat in **Ask** mode for Labs 1-3, 5-6, and the bonus labs.
 Lab 4 deliberately compares **Ask**, **Plan**, and **Agent** modes; use a local
-Agent session, review its changes, and approve only the scoped test command.
+Agent session and review its changes. Running tests is optional.
 Attach the named file using the context picker or paste its contents into chat.
 Review generated code before applying it. Never use real personal data or secrets
 in prompts or examples.
@@ -35,7 +35,7 @@ screenshot to open it at full size.
 | 1. Open Chat and add context | 5 min | [Open Chat and add context](labs/01-open-chat.md), steps 1-3: open chat and attach `FactorialCalculator.java` using `#file` or the context picker |
 | 2. Explain code | 7 min | [Explain code](labs/02-explain-code.md): explain `MysteryFunction.java`; use the plain-language prompt if `/explain` is unavailable |
 | 3. Document code | 8 min | [Document code](labs/03-document-code.md): generate Javadoc, request `@param` and `@return`, then review and insert it |
-| 4. Generate and review tests with Ask, Plan, and Agent | 15 min | [Compare modes through test generation](labs/04-unit-tests.md): attach root `calculator.js`, repeat the same three-test task in each mode, and compare suggested code, the plan, and Agent's file changes; optionally run `node --test mode-demo.test.js` |
+| 4. Ask, Plan and Agent modes | 15 min | [Ask, Plan and Agent modes](labs/04-chat-modes.md): use Ask to explain `calculator.js` and list edge cases, Plan to design new tests, then Agent to add them to `calculator.test.js` and review the changes; optionally run `npm test` after the timed exercise |
 | 5. Refactor safely | 8 min | [Refactor safely](labs/05-refactoring.md): refactor `FactorialCalculator.java`; check `factorial(5) = 120` and `factorial(0) = 1` |
 | 6. Roles and languages | 7 min | [Roles and languages](labs/06-roles-languages.md): try the mentor role and a language or code-translation prompt |
 | Recap and Q&A | 5 min | Share one improved prompt and one verified result |
@@ -58,6 +58,7 @@ These are outside the 60-minute agenda.
 | --- | --- | --- |
 | 1. Configure Copilot Chat | [Configure Copilot Chat](labs/bonus-01-configure-copilot.md) | VS Code keyboard shortcuts |
 | 2. Work at project level | [Working at a project level](labs/bonus-02-project-level.md) | React and Bootstrap setup |
+| 3. Create unit tests in Ask mode | [Create unit tests](labs/bonus-03-unit-tests.md) | Mocha test generation |
 
 Project creation is a chat walkthrough; installing and running a full React or
 Spring application is outside this session.
@@ -68,14 +69,9 @@ Spring application is outside this session.
 | --- | --- |
 | [MysteryFunction.java](samples/MysteryFunction.java) | Exercises 2 and 3; configuration bonus |
 | [ValidatorUtil.java](samples/ValidatorUtil.java) | Exercise 6: translate Java to Python |
-| [calculator.js](calculator.js) | Exercise 4: compare Ask, Plan, and Agent through test generation |
-| [calculator.test.js](calculator.test.js) | Existing Mocha starter tests; left unchanged in exercise 4 |
+| [calculator.js](calculator.js) | Exercise 4: explain in Ask mode and plan tests in Plan mode; unit-test bonus |
+| [calculator.test.js](calculator.test.js) | Exercise 4: extended by Agent; unit-test bonus |
 | [FactorialCalculator.java](samples/FactorialCalculator.java) | Exercise 1: file context; exercise 5: refactoring |
-
-Lab 4 creates `mode-demo.test.js` during the Agent pass. It uses Node.js's
-built-in test runner, not Mocha; run it with `node --test mode-demo.test.js`,
-not `npm test`. The file is intentionally not supplied so learners can observe
-which mode creates it.
 
 The Java samples and `calculator.js` are copied from the original training
 repository, not replaced with a different calculator.
