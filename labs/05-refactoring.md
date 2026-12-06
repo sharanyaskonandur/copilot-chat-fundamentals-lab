@@ -1,4 +1,4 @@
-# Lab 6: Refactoring Code (10 min)
+# Lab 5: Refactor Safely (8 min)
 
 **Goal:** Improve readability while checking for behavior changes.
 

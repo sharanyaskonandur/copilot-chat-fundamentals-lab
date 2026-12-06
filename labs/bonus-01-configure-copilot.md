@@ -1,4 +1,4 @@
-# Lab 1: Configure Copilot Chat (5 min)
+# Bonus Lab 1: Configure Copilot Chat (5 min)
 
 **Goal:** Configure a shortcut and explore Copilot Chat settings.
 

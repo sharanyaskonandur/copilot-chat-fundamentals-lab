@@ -1,4 +1,4 @@
-# Lab 5: Working with Commands (5 min)
+# Lab 1: Open Chat and Add Context (5 min)
 
 **Goal:** Discover chat commands and explicitly supply file context.
 
@@ -55,7 +55,7 @@ VS Code version. Never paste your password or access token into chat.
    Explain the factorial method in the attached file.
    ```
 
-4. Select the factorial method and ask Copilot Chat in VS Code:
+**Optional extension:** Select the factorial method and ask Copilot Chat in VS Code:
 
    ```text
    Simplify the selected factorial method without changing its behavior.

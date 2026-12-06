@@ -1,4 +1,4 @@
-# Lab 8: Working at a Project Level (5 min)
+# Bonus Lab 2: Working at a Project Level (5 min)
 
 **Goal:** Use chat to explore framework setup and project creation.
 
