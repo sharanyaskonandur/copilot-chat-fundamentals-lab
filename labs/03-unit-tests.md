@@ -2,8 +2,6 @@
 
 **Goal:** Compare a broad test request with a specific request, then run the tests.
 
-![Copilot generating calculator unit tests](../images/unit-tests.png)
-
 ## Steps
 
 1. Open and attach [calculator.js](../calculator.js). This is the original
@@ -20,7 +18,9 @@
    create unit tests for this function, incuding all edge cases using the Mocha framework
    ```
 
-4. Try the original command if your IDE offers it:
+   <a href="../images/unit-tests.png"><img src="../images/unit-tests.png" alt="Copilot generating calculator unit tests" width="420"></a>
+
+4. Try the original command if your VS Code version offers it:
 
    ```text
    /tests

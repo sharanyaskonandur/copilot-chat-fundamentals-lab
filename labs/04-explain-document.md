@@ -2,8 +2,6 @@
 
 **Goal:** Understand a method and generate accurate Javadoc.
 
-![Copilot explaining MysteryFunction.java](../images/explain.png)
-
 ## Steps
 
 1. Open and attach [MysteryFunction.java](../samples/MysteryFunction.java).
@@ -20,11 +18,15 @@
    algorithm, and describe its base cases and performance.
    ```
 
+   <a href="../images/explain.png"><img src="../images/explain.png" alt="Copilot explaining MysteryFunction.java" width="420"></a>
+
 2. Ask for documentation with the original prompt:
 
    ```text
    document the code using Javadocs annotation, including inline comments
    ```
+
+   <a href="../images/document.png"><img src="../images/document.png" alt="Copilot generating Javadoc documentation" width="420"></a>
 
 3. Make a follow-up more specific about the expected format, items, or examples.
    For example, request `@param`, `@return`, and a short usage example without
@@ -32,8 +34,7 @@
 4. Review the generated documentation and manually insert it into the Java
    file. Check the claims against the actual method before accepting them.
 
-![Copilot generating documentation](../images/document.png)
-![Inserting generated code into a file](../images/vscode-insert-code.png)
+   <a href="../images/vscode-insert-code.png"><img src="../images/vscode-insert-code.png" alt="Inserting generated code into a file" width="320"></a>
 
 **Checkpoint:** The explanation identifies recursive Fibonacci calculation:
 `mystery(5)` is `5`. Documentation should not claim that negative inputs are

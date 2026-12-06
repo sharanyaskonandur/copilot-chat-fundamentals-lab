@@ -2,8 +2,6 @@
 
 **Goal:** Use chat to explore framework setup and project creation.
 
-![Copilot walking through React and Bootstrap setup](../images/react-app.png)
-
 ## Steps
 
 1. Ask the original framework question in chat:
@@ -11,6 +9,8 @@
    ```text
    How do I create a REACT App that uses Bootstrap
    ```
+
+   <a href="../images/react-app.png"><img src="../images/react-app.png" alt="Copilot walking through React and Bootstrap setup" width="420"></a>
 
 2. Review the proposed commands, dependencies, and file structure. Ask whether
    the suggested tooling is current. You can copy reviewed commands into your
@@ -22,12 +22,13 @@
    @workspace /new Java MVC Spring
    ```
 
-4. Review the proposed workspace. If your IDE offers **Create Workspace**, you
+4. Review the proposed workspace. If VS Code offers **Create Workspace**, you
    may create it in a separate folder after reviewing it. Do not overwrite this
    lab repository.
-5. Try another framework and compare the suggested structure.
 
-![Original new-workspace flow](../images/copilot-chat-workspace-new.png)
+   <a href="../images/copilot-chat-workspace-new.png"><img src="../images/copilot-chat-workspace-new.png" alt="Original new-workspace flow" width="420"></a>
+
+5. Try another framework and compare the suggested structure.
 
 **Plain-language alternative:** If `@workspace /new` is unavailable:
 

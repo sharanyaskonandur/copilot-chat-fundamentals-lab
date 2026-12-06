@@ -2,8 +2,6 @@
 
 **Goal:** Improve readability while checking for behavior changes.
 
-![Copilot refactoring the factorial method](../images/refactor.png)
-
 ## Steps
 
 1. Open and attach [FactorialCalculator.java](../samples/FactorialCalculator.java).
@@ -12,6 +10,8 @@
    ```text
    can you improve the structure and readability of the method that calculates the factorial
    ```
+
+   <a href="../images/refactor.png"><img src="../images/refactor.png" alt="Copilot refactoring the factorial method" width="420"></a>
 
 2. Compare the before and after code. Check the loop, base cases, negative inputs,
    and Java `int` overflow behavior. Ask Copilot to separate a readability

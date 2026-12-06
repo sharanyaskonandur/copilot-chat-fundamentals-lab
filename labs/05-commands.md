@@ -2,8 +2,6 @@
 
 **Goal:** Discover chat commands and explicitly supply file context.
 
-![VS Code help showing commands and variables](../images/vscode-command-help.png)
-
 ## Steps
 
 1. Try the original help command:
@@ -12,9 +10,10 @@
    /help
    ```
 
+   <a href="../images/vscode-command-help.png"><img src="../images/vscode-command-help.png" alt="VS Code help showing commands and variables" width="420"></a>
+
 2. Inspect the available commands and context options. If `/help` is unavailable,
-   type `/` and inspect the suggestions instead. Compare VS Code and IntelliJ
-   IDEA if both are represented in the group.
+   type `/` and inspect the suggestions in VS Code instead.
 3. In VS Code, try adding a file with the context picker or `#file` reference
    offered by your version. Attach [FactorialCalculator.java](../samples/FactorialCalculator.java)
    even if another file is open, then ask:
@@ -23,14 +22,11 @@
    Explain the factorial method in the attached file.
    ```
 
-4. In IntelliJ IDEA, try `/simplify` if available, with that method selected.
-   In any IDE, the plain-language alternative is:
+4. Select the factorial method and ask Copilot Chat in VS Code:
 
    ```text
    Simplify the selected factorial method without changing its behavior.
    ```
-
-![IntelliJ IDEA chat help](../images/intellij-command-help.png)
 
 **Checkpoint:** The response uses the attached file, not just the active tab.
 `#file` supplies context; it is not a slash command. Commands and syntax in these

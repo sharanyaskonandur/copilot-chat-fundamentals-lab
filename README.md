@@ -1,19 +1,23 @@
-# GitHub Copilot Chat Fundamentals: 1-Hour Lab
+# GitHub Copilot Chat Fundamentals: 1-Hour Lab (VS Code)
 
-Eight hands-on labs matching the topics, sample prompts, and screenshots in the
+Eight VS Code-only hands-on labs matching the topics, sample prompts, and
+screenshots in the
 **GitHub Copilot Chat Hands-on Lab - 1 Hour** outline. Each lab page contains the
 steps, local sample-file links, screenshots, and a link to its original lab page.
 
-**Before the session:** Install VS Code or IntelliJ IDEA with Copilot Chat
+**Before the session:** Install VS Code with Copilot Chat
 enabled, sign in with a GitHub account with Copilot access, and open this
 repository locally. Install Node.js 22 or later and run `npm install` for the
 Mocha testing exercise. Java and Python files can be read in chat without
 installing their runtimes.
 
-Use regular Copilot Chat (**Ask** mode where available), not Agent mode.
+Use Copilot Chat in **Ask** mode, not Agent or Edit mode.
 Attach the named file using the context picker or paste its contents into chat.
 Review generated code before applying it. Never use real personal data or secrets
 in prompts or examples.
+
+Follow each lab's numbered steps in order. Screenshots appear as compact previews
+under the matching step; click a screenshot to open it at full size.
 
 ## 60-minute agenda
 
@@ -53,11 +57,11 @@ Its validation is demonstration code, not an authoritative identity validator.
 The original Java sample links also use `sample-code`, while their actual source
 directory is `sample_code`; the local links here resolve correctly.
 
-## IDE compatibility
+## VS Code version compatibility
 
 Screenshots and example commands are from the original labs and may show an
-older interface. Type `/` to discover commands supported by your current IDE.
-If `/help`, `/tests`, `/explain`, `/simplify`, `@workspace`, or `/new` is not
+older interface. Type `/` to discover commands supported by your VS Code version.
+If `/help`, `/tests`, `/explain`, `@workspace`, or `/new` is not
 available, use the plain-language alternative on the lab page. `#file` is a
 context reference, not a slash command; use the file picker if its syntax differs.
 

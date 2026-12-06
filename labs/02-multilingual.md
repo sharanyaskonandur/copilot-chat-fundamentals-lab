@@ -2,8 +2,6 @@
 
 **Goal:** Chat in another natural language and translate a code sample.
 
-![Spanish request answered with Python code](../images/vscode-multilingual-1.png)
-
 ## Steps
 
 1. Start a new chat without attaching a file. Ask for code in a natural language
@@ -19,6 +17,8 @@
    Importiere alle erforderlichen Bibliotheken für FileStreaming
    ```
 
+   <a href="../images/vscode-multilingual-1.png"><img src="../images/vscode-multilingual-1.png" alt="Spanish request answered with Python code" width="420"></a>
+
 2. Inspect which programming language Copilot chose. Repeat with an explicit
    target programming language and file-streaming task to make the request less
    ambiguous. Copilot may continue answering in your natural language.
@@ -29,10 +29,10 @@
    translate this class to Python
    ```
 
+   <a href="../images/vscode-multilingual-2.png"><img src="../images/vscode-multilingual-2.png" alt="Java-to-Python translation example" width="420"></a>
+
 4. Review the translation. Try a different target language, such as Go or Lisp.
    You may copy the generated code into a new file; running it is not required.
-
-![Java-to-Python translation example](../images/vscode-multilingual-2.png)
 
 **Source correction:** The original page calls the sample `Validator.java`, but
 the source contains `ValidatorUtil.java`. Its checks are demonstration behavior,
