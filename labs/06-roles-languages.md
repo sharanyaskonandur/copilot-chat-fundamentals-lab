@@ -30,9 +30,9 @@ The remaining variants are optional extensions within the same lab.
 
    ```text
    Write a simple dice game in JavaScript without external libraries. The player
-   and computer each roll one six-sided die once. Show both rolls and announce
-   who wins; if the rolls are equal, announce a draw. Explain the code for a
-   beginner.
+   and computer each roll one six-sided die once. The higher roll wins. Show
+   both rolls and announce who wins; if the rolls are equal, announce a draw.
+   Explain the code for a beginner.
    ```
 
 **Checkpoint:** The response includes useful prompt-improvement advice in
