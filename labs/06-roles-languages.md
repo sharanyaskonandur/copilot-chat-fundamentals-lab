@@ -8,37 +8,30 @@ The remaining variants are optional extensions within the same lab.
 
 ## Role prompting
 
-1. Start a fresh conversation in **Ask** mode. Set the mentor role:
+1. Start a fresh conversation. Use the original role prompt:
 
    ```text
    act as a mentor and after every request tell me how I could improve it
    ```
 
-2. In the same conversation, ask for a simple dice game:
+   <a href="../images/copilot-role-1.png"><img src="../images/copilot-role-1.png" alt="Copilot accepting the mentor role" width="420"></a>
+
+2. In the same conversation, use the original code request:
 
    ```text
-   can you give me the code for a simple dice game
+   can you give me the code to a NodeJS Express server App
    ```
+
+   <a href="../images/copilot-role-2.png"><img src="../images/copilot-role-2.png" alt="Mentor response to the Express server request" width="420"></a>
 
 3. Review both the suggested code and the mentor's advice about improving your
-   request. Check whether it asks you to clarify the programming language,
-   number of players, or winning rule. No installation or running code is
-   required for this chat exercise.
+   request. Do not install Express or create a server for this chat exercise.
 4. Make your request more specific using that feedback. Compare the next
    response with the first one and check whether it still follows the mentor role.
-   For example:
-
-   ```text
-   Write a simple dice game in JavaScript without external libraries. The player
-   and computer each roll one six-sided die once. The higher roll wins. Show
-   both rolls and announce who wins; if the rolls are equal, announce a draw.
-   Explain the code for a beginner.
-   ```
 
 **Checkpoint:** The response includes useful prompt-improvement advice in
-addition to code. Check that rolls range from 1 to 6 and equal rolls produce a
-draw. A role changes the style of a response, not its reliability; still review
-the generated suggestion.
+addition to code. A role changes the style of a response, not its reliability;
+still review the generated suggestion.
 
 ## Languages and code translation
 
