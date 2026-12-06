@@ -5,6 +5,36 @@
 **Setup:** This lab does not require Node.js, `npm install`, or a Java runtime.
 You can ask Copilot to explain the sample code without running it.
 
+## First-time setup: Sign in to GitHub Copilot Chat in VS Code
+
+Complete these steps before starting the lab if you are new to Copilot Chat.
+
+1. Create a [GitHub account](https://github.com/signup) if you do not have one,
+   then open this lab's folder in an up-to-date version of VS Code.
+2. Select the **Copilot** icon in VS Code and follow the setup or sign-in prompt.
+   If Copilot Chat is missing, open **Extensions** (`Ctrl+Shift+X` on Windows/Linux
+   or `Cmd+Shift+X` on macOS), search for **GitHub Copilot Chat**, and install the
+   extension published by **GitHub**.
+3. Choose **Sign in with GitHub** when prompted. In the browser, sign in to the
+   GitHub account you want to use for Copilot and approve the requested
+   authorization. Allow the browser to reopen VS Code if asked.
+4. Return to VS Code and finish any Copilot setup prompts. Eligible personal
+   accounts can use **Copilot Free** with usage limits; if you have a paid or
+   organization-provided plan, use the account that has access to it.
+5. Open the **Chat** view from the Copilot menu and send:
+
+   ```text
+   Explain what GitHub Copilot Chat can help me do in VS Code.
+   ```
+
+   A response confirms that you are ready to continue with the lab.
+
+**If sign-in does not work:** Check the **Accounts** menu in VS Code to confirm
+the correct GitHub account is signed in, then retry the Copilot sign-in prompt.
+If Chat reports a usage limit or missing access, check your Copilot plan or ask
+your organization's administrator to enable access. Button labels may vary by
+VS Code version. Never paste your password or access token into chat.
+
 ## Steps
 
 1. Try the original help command:
