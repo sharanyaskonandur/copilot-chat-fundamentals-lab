@@ -37,7 +37,7 @@ screenshot to open it at full size.
 | 3. Document code | 8 min | [Document code](labs/03-document-code.md): generate Javadoc, request `@param` and `@return`, then review and insert it |
 | 4. Ask, Plan and Agent modes | 15 min | [Ask, Plan and Agent modes](labs/04-chat-modes.md): use Ask to explain `calculator.js` and list edge cases, Plan to design new tests, then Agent to add them to `calculator.test.js` and review the changes; optionally run `npm test` after the timed exercise |
 | 5. Refactor safely | 8 min | [Refactor safely](labs/05-refactoring.md): refactor `FactorialCalculator.java`; check `factorial(5) = 120` and `factorial(0) = 1` |
-| 6. Roles and languages | 7 min | [Roles and languages](labs/06-roles-languages.md): try the mentor role and a language or code-translation prompt |
+| 6. Roles and languages | 7 min | [Roles and languages](labs/06-roles-languages.md): try the mentor role with a simple dice game and a Dutch language or code-translation prompt |
 | Recap and Q&A | 5 min | Share one improved prompt and one verified result |
 | **Total** | **60 min** | |
 
