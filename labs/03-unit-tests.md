@@ -1,6 +1,10 @@
 # Lab 3: Create Unit Tests (10 min)
 
-**Goal:** Compare a broad test request with a specific request, then run the tests.
+**Goal:** Compare a broad test request with a specific request, then review the
+tests. Running them is optional.
+
+**No-install path:** Complete steps 1-5, then use the chat-only review in step 6.
+You do not need Node.js, npm, or programming experience.
 
 ## Steps
 
@@ -35,19 +39,32 @@
    implementation; do not invent input validation. Return the full test file.
    ```
 
-6. Review and copy the generated tests into `calculator.test.js`. From the
+6. Review the generated tests. For a **chat-only review**, ask:
+
+   ```text
+   Explain these tests in plain language. For each test, show the inputs,
+   expected result or error, and why it matters. Compare the expectations
+   with calculator.js. Do not run commands or modify files.
+   ```
+
+   **Optional: run the tests.** If you want to execute them, install Node.js 22
+   or later and copy the reviewed tests into `calculator.test.js`. From the
    repository root, run:
 
    ```sh
+   npm install
    npm test
    ```
 
-7. If you need help running tests, ask Copilot. If a test fails, share its output
-   and ask whether the expectation or implementation is wrong before changing it.
+7. Discuss any unclear expected results with Copilot. If you chose to run the
+   tests and a test fails, share its output and ask whether the expectation or
+   implementation is wrong before changing it.
 
-**Checkpoint:** Tests pass and cover all six operators and the two explicit
-errors. This calculator uses `^` for exponentiation and does not validate that
-operands are finite numbers. Do not assume the behavior of the previous starter.
+**Checkpoint:** You can explain what the generated tests check and have reviewed
+coverage of all six operators and the two explicit errors. If you ran the tests,
+confirm they pass; a chat-only review does not verify execution. This calculator
+uses `^` for exponentiation and does not validate that operands are finite numbers.
+Do not assume the behavior of the previous starter.
 
 [Original lab: Create Unit Tests](https://github.com/sharanyaskonandur/copilot-fundamentals-training-labs/blob/c7fe4fc793872095e2059edc8608c4013b31e53a/demos/copilot-chat-exercises/create-unit-test.md)
 | [Back to agenda](../README.md)

@@ -7,9 +7,13 @@ sample files, compact screenshots, and links to the original labs.
 
 **Before the session:** Install VS Code with Copilot Chat
 enabled, sign in with a GitHub account with Copilot access, and open this
-repository locally. Install Node.js 22 or later and run `npm install` for the
-Mocha testing exercise. Java and Python files can be read in chat without
-installing their runtimes.
+repository locally. No programming experience or language runtimes are required
+to follow the chat exercises.
+
+**Optional setup for running tests:** Install Node.js 22 or later and run
+`npm install` from the repository root only if you want to execute the Mocha
+tests. Otherwise, skip installation and use the chat-only review in exercise 4.
+Java and Python files can also be read in chat without installing their runtimes.
 
 Use Copilot Chat in **Ask** mode, not Agent or Edit mode.
 Attach the named file using the context picker or paste its contents into chat.
@@ -28,7 +32,7 @@ screenshot to open it at full size.
 | 1. Open Chat and add context | 5 min | [Working with commands](labs/05-commands.md), steps 1-3: open chat and attach `FactorialCalculator.java` using `#file` or the context picker |
 | 2. Explain code | 7 min | [Explain and document code](labs/04-explain-document.md), step 1: explain `MysteryFunction.java`; use the plain-language prompt if `/explain` is unavailable |
 | 3. Document code | 8 min | [Explain and document code](labs/04-explain-document.md), steps 2-4: generate Javadoc, request `@param` and `@return`, then review and insert it |
-| 4. Generate and run tests | 15 min | [Create unit tests](labs/03-unit-tests.md): attach root `calculator.js`, extend `calculator.test.js`, and run `npm test` |
+| 4. Generate and review tests (optional: run them) | 15 min | [Create unit tests](labs/03-unit-tests.md): attach root `calculator.js`, generate tests, and review expected results in chat; optionally extend `calculator.test.js` and run `npm test` |
 | 5. Refactor safely | 8 min | [Refactoring code](labs/06-refactoring.md): refactor `FactorialCalculator.java`; check `factorial(5) = 120` and `factorial(0) = 1` |
 | 6. Roles and languages | 7 min | [Role prompting](labs/07-role-prompting.md), then [Multilingual chat](labs/02-multilingual.md): try the mentor role and a language or code-translation prompt |
 | Recap and Q&A | 5 min | Share one improved prompt and one verified result |

@@ -2,6 +2,9 @@
 
 **Goal:** Discover chat commands and explicitly supply file context.
 
+**Setup:** This lab does not require Node.js, `npm install`, or a Java runtime.
+You can ask Copilot to explain the sample code without running it.
+
 ## Steps
 
 1. Try the original help command:
