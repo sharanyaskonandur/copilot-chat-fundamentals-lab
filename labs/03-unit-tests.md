@@ -1,0 +1,53 @@
+# Lab 3: Create Unit Tests (10 min)
+
+**Goal:** Compare a broad test request with a specific request, then run the tests.
+
+![Copilot generating calculator unit tests](../images/unit-tests.png)
+
+## Steps
+
+1. Open and attach [calculator.js](../calculator.js). This is the original
+   calculator, exported as a function taking `(num1, num2, operator)`.
+2. Ask Copilot Chat to create unit tests without specifying a framework:
+
+   ```text
+   Create unit tests for this function.
+   ```
+
+3. Repeat with the original framework-specific prompt (spelling retained):
+
+   ```text
+   create unit tests for this function, incuding all edge cases using the Mocha framework
+   ```
+
+4. Try the original command if your IDE offers it:
+
+   ```text
+   /tests
+   ```
+
+5. Attach [calculator.test.js](../calculator.test.js) and ask for a usable result:
+
+   ```text
+   Extend these starter tests using Mocha, CommonJS, and node:assert/strict.
+   Keep the existing tests. Cover +, -, *, %, ^, /, negative and fractional
+   operands, division by zero, and invalid operators. Match the current
+   implementation; do not invent input validation. Return the full test file.
+   ```
+
+6. Review and copy the generated tests into `calculator.test.js`. From the
+   repository root, run:
+
+   ```sh
+   npm test
+   ```
+
+7. If you need help running tests, ask Copilot. If a test fails, share its output
+   and ask whether the expectation or implementation is wrong before changing it.
+
+**Checkpoint:** Tests pass and cover all six operators and the two explicit
+errors. This calculator uses `^` for exponentiation and does not validate that
+operands are finite numbers. Do not assume the behavior of the previous starter.
+
+[Original lab: Create Unit Tests](https://github.com/sharanyaskonandur/copilot-fundamentals-training-labs/blob/c7fe4fc793872095e2059edc8608c4013b31e53a/demos/copilot-chat-exercises/create-unit-test.md)
+| [Back to agenda](../README.md)

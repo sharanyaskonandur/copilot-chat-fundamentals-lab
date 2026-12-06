@@ -1,193 +1,74 @@
-# GitHub Copilot Chat: 1-Hour Lab
+# GitHub Copilot Chat Fundamentals: 1-Hour Lab
 
-A beginner-friendly, hands-on lab focused only on Copilot Chat: explain code,
-write documentation, generate tests, refactor, and improve prompts.
+Eight hands-on labs matching the topics, sample prompts, and screenshots in the
+**GitHub Copilot Chat Hands-on Lab - 1 Hour** outline. Each lab page contains the
+steps, local sample-file links, screenshots, and a link to its original lab page.
 
-**Before the session:** Have VS Code with GitHub Copilot Chat enabled, a GitHub
-account with Copilot access, and Node.js 22 or later. Clone or download this
-repository and open its folder in VS Code. No package installation is needed.
+**Before the session:** Install VS Code or IntelliJ IDEA with Copilot Chat
+enabled, sign in with a GitHub account with Copilot access, and open this
+repository locally. Install Node.js 22 or later and run `npm install` for the
+Mocha testing exercise. Java and Python files can be read in chat without
+installing their runtimes.
 
-Use **Ask** mode throughout, not Agent or Edit mode. If your IDE does not have a
-mode selector, use its regular chat panel. Review suggestions and manually apply
-only the code you understand. Do not paste secrets or private data into chat.
+Use regular Copilot Chat (**Ask** mode where available), not Agent mode.
+Attach the named file using the context picker or paste its contents into chat.
+Review generated code before applying it. Never use real personal data or secrets
+in prompts or examples.
 
-| Exercise | Time |
-| --- | ---: |
-| 1. Open chat and add context | 5 min |
-| 2. Explain code | 10 min |
-| 3. Document code | 10 min |
-| 4. Generate and run unit tests | 15 min |
-| 5. Refactor without changing behavior | 10 min |
-| 6. Role prompting and multilingual chat | 10 min |
-| **Total** | **60 min** |
+## 60-minute agenda
 
-## 1. Open chat and add context (5 min)
+| Lab | Time | Screenshot included |
+| --- | ---: | --- |
+| [1. Configure Copilot Chat](labs/01-configure-copilot.md) | 5 min | Keyboard shortcuts filtered to Copilot Chat |
+| [2. Copilot is multilingual](labs/02-multilingual.md) | 5 min | Spanish request answered with Python code |
+| [3. Create unit tests](labs/03-unit-tests.md) | 10 min | Tests generated for `calculator.js` |
+| [4. Explain and document code](labs/04-explain-document.md) | 10 min | Explanation of `MysteryFunction.java` |
+| [5. Working with commands](labs/05-commands.md) | 5 min | `/help` commands and variables |
+| [6. Refactoring code](labs/06-refactoring.md) | 10 min | Factorial method refactoring |
+| [7. Role prompting](labs/07-role-prompting.md) | 5 min | Chat accepting a mentor role |
+| [8. Working at a project level](labs/08-project-level.md) | 5 min | React and Bootstrap setup |
+| Wrap-up: share one improved prompt and one verified result | 5 min | |
+| **Total** | **60 min** | |
 
-Open [calculator.js](calculator.js) and the Copilot Chat panel. Attach the file
-using the chat context picker (usually **Add Context** or a paperclip). If file
-attachments are unavailable, paste its contents into the prompt.
+The agenda is timeboxed. For labs with multiple variants, try one first and
+discuss the remaining variants. Project creation is a chat walkthrough;
+installing and running a full React or Spring application is outside this hour.
 
-```text
-Using the attached calculator.js, summarize what this module does in
-three bullets. Do not change any files.
-```
+## Sample files
 
-Type `/` in the chat input and inspect the available commands. Command support
-varies by IDE and version; the plain-language prompts in this lab work without
-slash commands.
+| File | Used in |
+| --- | --- |
+| [MysteryFunction.java](samples/MysteryFunction.java) | Configure; explain and document |
+| [ValidatorUtil.java](samples/ValidatorUtil.java) | Translate Java to Python |
+| [calculator.js](calculator.js) | Generate Mocha tests |
+| [calculator.test.js](calculator.test.js) | Three starter tests to extend |
+| [FactorialCalculator.java](samples/FactorialCalculator.java) | Refactoring |
 
-**Checkpoint:** The response describes this calculator, not a generic example.
-Keep attaching the relevant files when you start a new conversation.
+The Java samples and `calculator.js` are copied from the original training
+repository, not replaced with a different calculator.
+**Source correction:** The original multilingual page names `Validator.java`,
+but that file does not exist at the referenced revision. The available class is
+`ValidatorUtil.java`; this repository uses its real filename and class name.
+Its validation is demonstration code, not an authoritative identity validator.
+The original Java sample links also use `sample-code`, while their actual source
+directory is `sample_code`; the local links here resolve correctly.
 
-## 2. Explain code (10 min)
+## IDE compatibility
 
-Keep `calculator.js` attached. Compare a short prompt with a specific one:
+Screenshots and example commands are from the original labs and may show an
+older interface. Type `/` to discover commands supported by your current IDE.
+If `/help`, `/tests`, `/explain`, `/simplify`, `@workspace`, or `/new` is not
+available, use the plain-language alternative on the lab page. `#file` is a
+context reference, not a slash command; use the file picker if its syntax differs.
 
-```text
-Explain this code.
-```
-
-```text
-Explain calculate() to a JavaScript beginner. Describe its inputs,
-return value, supported operations, and errors. Walk through
-calculate("divide", 12, 3) step by step. Do not rewrite the code.
-```
-
-Follow up:
-
-```text
-What happens with a zero divisor, an unsupported operation, a numeric
-string, NaN, and Infinity? Point to the relevant checks in the file.
-```
-
-**Checkpoint:** Verify the explanation against the code. Division by zero
-throws `RangeError`; non-finite or non-number operands throw `TypeError`;
-an unsupported operation with valid operands throws `Error`.
-
-## 3. Document code (10 min)
-
-Ask for documentation with an explicit format and constraint:
-
-```text
-Write a JSDoc comment for calculate() in the attached calculator.js.
-Include parameter types, supported operation names, the return type,
-errors, and two usage examples. Return only the comment; do not change
-the implementation or add inline comments.
-```
-
-Review it, then paste the comment immediately above `calculate()`.
-
-Follow up:
-
-```text
-Check this documentation against the implementation. Is anything
-inaccurate or missing? Keep the explanation concise.
-```
-
-**Checkpoint:** The documentation describes actual behavior, including input
-validation and division by zero. Examples use the exported `calculate` function.
-
-## 4. Generate and run unit tests (15 min)
-
-Attach both `calculator.js` and [calculator.test.js](calculator.test.js).
-Run the three starter tests in your terminal:
-
-```sh
-npm test
-```
-
-First try:
-
-```text
-Write tests for this calculator.
-```
-
-Then make the request precise:
-
-```text
-Extend the attached calculator.test.js using only node:test and
-node:assert/strict, with CommonJS imports and no external dependencies.
-Keep the existing tests. Add tests for subtract and multiply, negative
-numbers, zero operands, fractional results, division by zero, unsupported
-operations, and invalid operands including strings, NaN, and Infinity
-in either operand position. Assert error types and messages.
-Return the complete test file.
-```
-
-Review and copy the result into `calculator.test.js`, then run `npm test` again.
-If a test fails, attach the current files and paste the failure:
-
-```text
-Explain this test failure using the attached implementation and tests.
-Identify whether the expectation or implementation is wrong before
-suggesting the smallest correction. Do not weaken a test just to pass.
-```
-
-**Checkpoint:** The expanded tests pass, cover the requested edge cases, and
-check results and errors rather than merely calling the function.
-If time runs short, prioritize subtraction, multiplication, division by zero,
-and invalid operands.
-
-## 5. Refactor without changing behavior (10 min)
-
-Attach the current `calculator.js` and `calculator.test.js`.
-
-```text
-Refactor calculate() to make operation dispatch easier to read.
-Preserve the CommonJS export, supported operations, input validation
-order, return values, error types, and exact error messages.
-Do not add dependencies or new features. Return the proposed function
-and explain the changes.
-```
-
-Compare the suggestion with the original, apply it manually, and run:
-
-```sh
-npm test
-```
-
-Follow up:
-
-```text
-Review the refactor against the tests. What behavior might still be
-untested? Suggest one meaningful regression test.
-```
-
-**Checkpoint:** The existing and expanded tests still pass. A readability
-improvement must not silently accept previously invalid inputs.
-
-## 6. Role prompting and multilingual chat (10 min)
-
-Start a fresh conversation and attach the current calculator and tests.
-
-```text
-Act as a JavaScript mentor. Review these files for one concrete
-improvement. Explain the tradeoff, and show how I could make my prompt
-more specific. Do not modify files or add new features.
-```
-
-Ask the same question in a natural language of your choice, or use:
-
-```text
-Explain calculate() in Spanish for a beginner. Keep JavaScript
-identifiers unchanged and include one example.
-```
-
-Then explore programming-language translation without setting up another project:
-
-```text
-Translate calculate() to Python. Preserve its supported operations and
-validation intent. Explain differences in number handling and exception
-types rather than claiming the behavior is identical. Do not create files.
-```
-
-**Checkpoint:** Compare the responses. Identify one claim you verified, one
-language difference, and one prompt you improved. The translation is a discussion
-exercise; no Python installation is required.
-
----
+## Attribution and deck verification
 
 Adapted from the
-[Copilot Chat exercises](https://github.com/sharanyaskonandur/copilot-fundamentals-training-labs/tree/main/demos/copilot-chat-exercises).
-This shortened lab omits IDE customization, screenshots, full-project generation,
-and unrelated demos. See [LICENSE](LICENSE) for the original MIT license notice.
+[original Copilot Chat exercises](https://github.com/sharanyaskonandur/copilot-fundamentals-training-labs/tree/c7fe4fc793872095e2059edc8608c4013b31e53a/demos/copilot-chat-exercises).
+Original sample code and screenshots are retained under the [MIT license](LICENSE).
+Only chat-related labs and their supporting assets are included.
+
+The eight topics and picture descriptions above match the supplied deck summary.
+The SharePoint presentation itself was not accessible in this session, so its
+slide text, speaker notes, and embedded pictures have not been independently
+verified against these pages.

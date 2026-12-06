@@ -1,12 +1,15 @@
 {
-  "name": "copilot-chat-1-hour-lab",
+  "name": "copilot-chat-fundamentals-lab",
   "version": "1.0.0",
   "private": true,
-  "description": "A dependency-free starter for a 60-minute Copilot Chat lab.",
+  "description": "Eight Copilot Chat exercises with original samples and Mocha starter tests.",
   "scripts": {
-    "test": "node --test calculator.test.js"
+    "test": "mocha calculator.test.js"
   },
   "engines": {
     "node": ">=22"
+  },
+  "devDependencies": {
+    "mocha": "^11.0.0"
   }
 }

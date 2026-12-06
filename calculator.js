@@ -1,28 +1,36 @@
-function calculate(operation, left, right) {
-  if (!Number.isFinite(left) || !Number.isFinite(right)) {
-    throw new TypeError("Operands must be finite numbers");
-  }
+/**
+ * @description: A claculator module that can add, subtract, multiply, modulo,
+ *              exponent and divide by taking in two numbers and an operator.
+ *              It throws an error if the operator is invalid or if the second
+ *              number is zero and the operator is division.
+ *
+ * @param {number} num1
+ * @param {number} num2
+ * @param {string} operator
+ *
+ * @returns {number} result of the operation
+ */
 
-  if (operation === "add") {
-    return left + right;
-  }
-
-  if (operation === "subtract") {
-    return left - right;
-  }
-
-  if (operation === "multiply") {
-    return left * right;
-  }
-
-  if (operation === "divide") {
-    if (right === 0) {
-      throw new RangeError("Cannot divide by zero");
+// the calculator function
+const calculator = (num1, num2, operator) => {
+    if (operator === '+') {
+        return num1 + num2;
+    } else if (operator === '-') {
+        return num1 - num2;
+    } else if (operator === '*') {
+        return num1 * num2;
+    } else if (operator === '%') {
+        return num1 % num2;
+    } else if (operator === '^') {
+        return num1 ** num2;
+    } else if (operator === '/' && num2 !== 0) {
+        return num1 / num2;
+    } else if (num2 === 0 && operator === '/'){
+        throw new Error('Division by zero');
+    } else {
+        throw new Error('Invalid operator');
     }
-    return left / right;
-  }
-
-  throw new Error("Unsupported operation");
 }
 
-module.exports = { calculate };
+// export the calculator function
+module.exports = calculator;
