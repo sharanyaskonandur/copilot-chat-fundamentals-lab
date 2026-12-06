@@ -1,0 +1,12 @@
+{
+  "name": "copilot-chat-1-hour-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A dependency-free starter for a 60-minute Copilot Chat lab.",
+  "scripts": {
+    "test": "node --test calculator.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
