@@ -2,7 +2,7 @@
 
 Six VS Code-only hands-on exercises following the
 **GitHub Copilot Chat Hands-on Lab - 1 Hour** deck, with an Ask, Plan, and Agent
-comparison in the test-generation exercise, plus three optional bonus labs.
+comparison in the test-generation exercise, plus four optional bonus labs.
 The exercises use lab pages numbered in agenda order, with step-by-step instructions,
 sample files, compact screenshots, and links to the original labs.
 
@@ -16,9 +16,11 @@ to follow the chat exercises.
 tests in exercise 4. Otherwise, skip installation and review the tests in chat.
 Java and Python files can also be read in chat without installing their runtimes.
 
-Use Copilot Chat in **Ask** mode for Labs 1-3, 5-6, and the bonus labs.
+Use Copilot Chat in **Ask** mode for Labs 1-3, 5-6, and Bonus Labs 1-3.
 Lab 4 deliberately compares **Ask**, **Plan**, and **Agent** modes; use a local
 Agent session and review its changes. Running tests is optional.
+Bonus Lab 4 uses a local **Agent** session to explore agent skills without
+changing application code or running commands.
 Attach the named file using the context picker or paste its contents into chat.
 Review generated code before applying it. Never use real personal data or secrets
 in prompts or examples.
@@ -59,6 +61,7 @@ These are outside the 60-minute agenda.
 | 1. Configure Copilot Chat | [Configure Copilot Chat](labs/bonus-01-configure-copilot.md) | VS Code keyboard shortcuts |
 | 2. Work at project level | [Working at a project level](labs/bonus-02-project-level.md) | React and Bootstrap setup |
 | 3. Create unit tests in Ask mode | [Create unit tests](labs/bonus-03-unit-tests.md) | Mocha test generation |
+| 4. Create and use an agent skill | [Agent skills](labs/bonus-04-agent-skills.md) | No screenshot; copyable skill example |
 
 Project creation is a chat walkthrough; installing and running a full React or
 Spring application is outside this session.
@@ -69,7 +72,7 @@ Spring application is outside this session.
 | --- | --- |
 | [MysteryFunction.java](samples/MysteryFunction.java) | Exercises 2 and 3; configuration bonus |
 | [ValidatorUtil.java](samples/ValidatorUtil.java) | Exercise 6: translate Java to Python |
-| [calculator.js](calculator.js) | Exercise 4: explain in Ask mode and plan tests in Plan mode; unit-test bonus |
+| [calculator.js](calculator.js) | Exercise 4: explain in Ask mode and plan tests in Plan mode; unit-test and agent-skills bonuses |
 | [calculator.test.js](calculator.test.js) | Exercise 4: extended by Agent; unit-test bonus |
 | [FactorialCalculator.java](samples/FactorialCalculator.java) | Exercise 1: file context; exercise 5: refactoring |
 
@@ -92,6 +95,9 @@ context reference, not a slash command; use the file picker if its syntax differ
 For Lab 4, use the chat mode/agent picker. If **Plan** is not listed but `/plan`
 is available, use that planning entry point. Follow the lab's fallback guidance
 if neither is available; an Ask response with planning wording is not Plan mode.
+For Bonus Lab 4, agent skills require a supported VS Code/Copilot version and
+Agent mode. Use the lab's manual-context fallback if skills are unavailable;
+attaching `SKILL.md` is not automatic skill discovery.
 
 ## Attribution and deck verification
 
@@ -100,10 +106,14 @@ Adapted from the
 Original sample code and screenshots are retained under the [MIT license](LICENSE).
 Only chat-related labs and their supporting assets are included.
 
-The first six exercises and bonus labs follow the supplied deck outline.
+The first six exercises and Bonus Labs 1-3 follow the supplied deck outline.
 Lab 4's mode comparison is an adaptation based on the current
 [Copilot Plan-mode documentation](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-plan-mode)
 and [Agent-mode documentation](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-agent-mode),
+not a verified part of the original deck.
+Bonus Lab 4 is an optional extension based on the current
+[agent-skills documentation](https://docs.github.com/en/copilot/concepts/customizations/agent-skills)
+and [skill-creation guide](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills),
 not a verified part of the original deck.
 The SharePoint presentation itself was not accessible in this session, so its
 slide text, speaker notes, and embedded pictures have not been independently
