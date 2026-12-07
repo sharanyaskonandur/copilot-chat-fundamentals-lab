@@ -2,7 +2,7 @@
 
 Six VS Code-only hands-on exercises following the
 **GitHub Copilot Chat Hands-on Lab - 1 Hour** deck, with an Ask, Plan, and Agent
-comparison in the test-generation exercise, plus four optional bonus labs.
+comparison in the test-generation exercise, plus six optional bonus labs.
 The exercises use lab pages numbered in agenda order, with step-by-step instructions,
 sample files, compact screenshots, and links to the original labs.
 
@@ -19,6 +19,10 @@ Java and Python files can also be read in chat without installing their runtimes
 Use Copilot Chat in **Ask** mode for Labs 1-3, 5-6, and Bonus Labs 1-3.
 Bonus Lab 4 uses a local **Agent** session to try a reusable skill without
 changing application code or running commands.
+Bonus Lab 5 uses **Ask** mode to try custom instructions. Bonus Lab 6 uses a
+custom agent with reading and search tools only. Create customization files
+are included under `.github/` for inspection and hands-on practice; no
+application changes or command execution are needed.
 Lab 4 deliberately compares **Ask**, **Plan**, and **Agent** modes; use a local
 Agent session and review its changes. Running tests is optional.
 Attach the named file using the context picker or paste its contents into chat.
@@ -62,6 +66,22 @@ These are outside the 60-minute agenda.
 | 2. Work at project level | [Working at a project level](labs/bonus-02-project-level.md) | React and Bootstrap setup |
 | 3. Create unit tests in Ask mode | [Create unit tests](labs/bonus-03-unit-tests.md) | Mocha test generation |
 | 4. Create and use an agent skill | [Create and use an agent skill](labs/bonus-04-skills.md) | No screenshot; follow the steps |
+| 5. Add custom instructions | [Add custom instructions](labs/bonus-05-instructions.md) | No screenshot; follow the steps |
+| 6. Create a custom agent | [Create a custom agent](labs/bonus-06-custom-agents.md) | No screenshot; follow the steps |
+
+The repository includes example Copilot customizations in these standard
+workspace locations:
+
+| Customization | File |
+| --- | --- |
+| Agent skill | [.github/skills/code-mentor/SKILL.md](.github/skills/code-mentor/SKILL.md) |
+| Project-wide instructions | [.github/copilot-instructions.md](.github/copilot-instructions.md) |
+| File-specific instructions | [.github/instructions/calculator-tests.instructions.md](.github/instructions/calculator-tests.instructions.md) |
+| Custom agent | [.github/agents/lab-reviewer.agent.md](.github/agents/lab-reviewer.agent.md) |
+
+These are real workspace customizations and may be loaded by compatible
+GitHub Copilot sessions. Review them before using this repository for other
+work; the instructions provide extra guidance for code explanations and tests.
 
 Project creation is a chat walkthrough; installing and running a full React or
 Spring application is outside this session.
@@ -72,8 +92,8 @@ Spring application is outside this session.
 | --- | --- |
 | [MysteryFunction.java](samples/MysteryFunction.java) | Exercises 2 and 3; configuration bonus |
 | [ValidatorUtil.java](samples/ValidatorUtil.java) | Exercise 6: translate Java to Python |
-| [calculator.js](calculator.js) | Exercise 4: explain in Ask mode and plan tests in Plan mode; unit-test and skills bonuses |
-| [calculator.test.js](calculator.test.js) | Exercise 4: extended by Agent; unit-test bonus |
+| [calculator.js](calculator.js) | Exercise 4: explain in Ask mode and plan tests in Plan mode; Bonus Labs 3-6 |
+| [calculator.test.js](calculator.test.js) | Exercise 4: extended by Agent; unit-test and custom-agent bonuses |
 | [FactorialCalculator.java](samples/FactorialCalculator.java) | Exercise 1: file context; exercise 5: refactoring |
 
 The Java samples and `calculator.js` are copied from the original training
@@ -97,6 +117,10 @@ is available, use that planning entry point. Follow the lab's fallback guidance
 if neither is available; an Ask response with planning wording is not Plan mode.
 For Bonus Lab 4, use a VS Code version with Agent Skills support. The lab includes
 a manual file-creation alternative and a chat-only fallback if skills are unavailable.
+Bonus Labs 5-6 also include manual setup and chat-only fallbacks. Use the GitHub
+Copilot harness; customization locations and tool support can differ in other
+harnesses. A pasted prompt does not demonstrate automatic instruction loading
+or a custom agent's tool configuration.
 
 ## Attribution and deck verification
 
@@ -109,6 +133,10 @@ The first six exercises and Bonus Labs 1-3 follow the supplied deck outline.
 Bonus Lab 4 is an additional exercise based on the current
 [VS Code Agent Skills documentation](https://code.visualstudio.com/docs/agent-customization/agent-skills),
 not a verified part of the original deck.
+Bonus Labs 5-6 are additional exercises based on the current
+[VS Code custom instructions documentation](https://code.visualstudio.com/docs/agent-customization/custom-instructions)
+and [custom agents documentation](https://code.visualstudio.com/docs/agent-customization/custom-agents),
+not verified parts of the original deck.
 Lab 4's mode comparison is an adaptation based on the current
 [Copilot Plan-mode documentation](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-plan-mode)
 and [Agent-mode documentation](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-agent-mode),

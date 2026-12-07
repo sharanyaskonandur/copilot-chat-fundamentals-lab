@@ -22,15 +22,18 @@ includes scripts or external tools.
 
 ## Steps
 
-1. Open the Command Palette and run **Chat: Open Customizations**. Select
-   **Skills**, then **New Skill** under **Workspace**, and name it `code-mentor`.
-   Choose a project location supported by GitHub Copilot if prompted.
+1. In the VS Code Explorer, open
+   [.github/skills/code-mentor/SKILL.md](../.github/skills/code-mentor/SKILL.md).
+   This is the workspace skill included with the lab. Run **Chat: Open
+   Customizations** and select **Skills** to see whether VS Code lists it.
 
-   If that interface is unavailable, use the VS Code Explorer to create
-   `.github/skills/code-mentor/SKILL.md` in the repository root. Keep the
-   directory name and the frontmatter `name` identical.
+   If the file is missing, create it at that path. The directory name and the
+   frontmatter `name` must both be `code-mentor`. If VS Code's customization
+   editor is available, you can also create the skill there and choose the
+   workspace location.
 
-2. Replace the generated skill contents with the following and save:
+2. Compare the file with this skill definition. If it differs, edit it to match
+   and save:
 
    ```markdown
    ---
